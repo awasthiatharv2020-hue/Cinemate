@@ -1,0 +1,218 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CineMate | Discover Your Next Movie</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <a href="#" class="logo">Cine<span>Mate.</span></a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#trending">Trending</a>
+            <a href="#discover">Discover</a>
+            <a href="#recommendations">For You</a>
+        </nav>
+
+        <a href="#watchlist" class="watchlist-link">
+            My Watchlist
+        </a>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="eyebrow">YOUR PERSONAL MOVIE GUIDE</p>
+
+            <h1>
+                Every mood has<br>
+                <span>a movie.</span>
+            </h1>
+
+            <p class="hero-description">
+                Discover incredible movies, explore new stories
+                and find your next favourite film.
+            </p>
+
+            <a href="#discover" class="primary-btn">
+                Find My Movie →
+            </a>
+
+        </div>
+
+        <div class="hero-note">
+            <span>01 / 03</span>
+            <p>Discover. Explore. Experience.</p>
+        </div>
+
+    </section>
+
+
+<section class="search-section">
+  <h2>Find Your Movie</h2>
+
+  <input
+    type="text"
+    id="movie-search"
+    placeholder="Search movies by name..."
+  >
+
+  <p id="search-message"></p>
+</section>
+
+
+
+    <!-- Trending Movies -->
+    
+<section class="trending-section" id="trending">
+  <h2>Trending This Week</h2>
+
+  <div class="movie-grid" id="movie-container">
+  </div>
+</section>
+
+
+           
+
+
+
+    <!-- Mood Discovery -->
+    <section class="section mood-section" id="discover">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">LET YOUR MOOD DECIDE</p>
+                <h2>What are you feeling today?</h2>
+            </div>
+        </div>
+
+        <div class="mood-grid">
+
+            <button class="mood-card" data-mood="Thriller">
+                <span>♟</span>
+                <strong>Mind Games</strong>
+                <small>Mystery & Thriller</small>
+            </button>
+
+            <button class="mood-card" data-mood="Sci-Fi">
+                <span>✦</span>
+                <strong>Beyond Reality</strong>
+                <small>Sci-Fi & Fantasy</small>
+            </button>
+
+            <button class="mood-card" data-mood="Comedy">
+                <span>☀</span>
+                <strong>Feel Good</strong>
+                <small>Comedy & Lighthearted</small>
+            </button>
+
+            <button class="mood-card" data-mood="Action">
+                <span>⚡</span>
+                <strong>High Energy</strong>
+                <small>Action & Adventure</small>
+            </button>
+
+        </div>
+
+        <p id="mood-message" class="mood-message">
+            Choose your mood to explore movies.
+        </p>
+
+    </section>
+
+
+    <!-- Personalized Recommendations -->
+    <section class="section" id="recommendations">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">MADE FOR YOUR TASTE</p>
+                <h2>Picked For You</h2>
+            </div>
+            <span class="section-label">PERSONALIZED</span>
+        </div>
+
+        <div class="recommendation-card">
+
+            <div class="recommendation-poster">
+                <span>THE PRESTIGE</span>
+            </div>
+
+            <div class="recommendation-info">
+
+                <span class="match-badge">95% MATCH</span>
+
+                <h2>The Prestige</h2>
+
+                <p class="movie-meta">
+                    2006 · Mystery · Thriller · Drama
+                </p>
+
+                <p class="why-title">WHY THIS MOVIE?</p>
+
+                <p class="why-description">
+                    You enjoy mysterious stories, clever plots
+                    and unexpected twists. This movie matches
+                    those preferences perfectly.
+                </p>
+
+                <button class="primary-btn save-btn"
+                    data-movie="The Prestige">
+                    + Add to Watchlist
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Watchlist -->
+    <section class="section" id="watchlist">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">SAVED FOR LATER</p>
+                <h2>My Watchlist</h2>
+            </div>
+        </div>
+
+        <div id="watchlist-items">
+            <p class="empty-message">
+                Your watchlist is empty. Save a movie to see it here.
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <a href="#home" class="logo">Cine<span>Mate.</span></a>
+        <p>Made for people who love great stories.</p>
+        <p class="copyright">© 2026 CineMate. All rights reserved.</p>
+    </footer>
+
+
+   <script src="movies.js"></script>
+   <script src="script.js"></script>
+</body>
+
+</html>
+
+        
