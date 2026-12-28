@@ -1,0 +1,592 @@
+
+/* BASIC SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #101019;
+    color: #f5f3ff;
+    font-family: Arial, sans-serif;
+}
+
+
+/* NAVIGATION BAR */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    background: #101019;
+    border-bottom: 1px solid #292737;
+}
+
+.logo {
+    color: white;
+    font-size: 27px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #a78bfa;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a,
+.watchlist-link {
+    color: #c6c3d3;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+.watchlist-link {
+    border: 1px solid #8062c9;
+    padding: 11px 17px;
+    border-radius: 7px;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 480px;
+    padding: 100px 10%;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+
+    background:
+        linear-gradient(90deg, #101019 15%, #101019cc 55%, #10101944),
+        radial-gradient(ellipse at 80% 50%, #6441a5, #25213b 40%, #101019 75%);
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.eyebrow {
+    color: #ad91f5;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 16px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 76px);
+    line-height: 1.1;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: #a78bfa;
+}
+
+.hero-description {
+    color: #c0bdce;
+    line-height: 1.8;
+    max-width: 450px;
+    margin-bottom: 30px;
+}
+
+.primary-btn {
+    display: inline-block;
+    background: #8060d4;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 15px 23px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    background: #9b7cf0;
+    transform: translateY(-3px);
+}
+
+.hero-note {
+    position: absolute;
+    bottom: 25px;
+    right: 8%;
+    color: #aaa5bc;
+    font-size: 12px;
+}
+
+
+/* COMMON SECTIONS */
+
+.section {
+    padding: 75px 8%;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 30px;
+}
+
+.section-heading h2 {
+    font-size: 30px;
+}
+
+.section-label {
+    color: #a78bfa;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+
+/* TRENDING MOVIES */
+
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.movie-card {
+    min-width: 0;
+}
+
+.poster {
+    height: 270px;
+    border-radius: 9px;
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 17px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.poster:hover {
+    transform: translateY(-7px);
+}
+
+.poster-number {
+    font-size: 12px;
+    color: #ffffffaa;
+}
+
+.poster-title {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.poster-one {
+    background: linear-gradient(145deg, #172d4d, #75529b, #17101e);
+}
+
+.poster-two {
+    background: linear-gradient(145deg, #0e3148, #477b9a, #121326);
+}
+
+.poster-three {
+    background: linear-gradient(145deg, #222329, #71484c, #0d101b);
+}
+
+.poster-four {
+    background: linear-gradient(145deg, #163d45, #5a637e, #19182b);
+}
+
+.movie-card h3 {
+    margin-bottom: 7px;
+    font-size: 17px;
+}
+
+.movie-card p {
+    color: #aaa7b8;
+    font-size: 12px;
+}
+
+.save-btn {
+    margin-top: 13px;
+}
+
+
+/* MOOD SECTION */
+
+.mood-section {
+    background: #171622;
+}
+
+.mood-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.mood-card {
+    background: #242133;
+    border: 1px solid #38334c;
+    border-radius: 10px;
+    color: white;
+    padding: 25px 15px;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.mood-card span {
+    display: block;
+    color: #b69afa;
+    font-size: 27px;
+    margin-bottom: 16px;
+}
+
+.mood-card strong {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.mood-card small {
+    color: #aaa5ba;
+}
+
+.mood-card:hover,
+.mood-card.active {
+    border-color: #a78bfa;
+    background: #332849;
+    transform: translateY(-4px);
+}
+
+.mood-message {
+    color: #b8b2ca;
+    margin-top: 22px;
+    font-size: 14px;
+}
+
+
+/* RECOMMENDATION SECTION */
+
+.recommendation-card {
+    display: flex;
+    gap: 35px;
+    padding: 28px;
+    background: #1d1a2b;
+    border: 1px solid #39334e;
+    border-radius: 12px;
+}
+
+.recommendation-poster {
+    min-width: 200px;
+    height: 270px;
+    background: linear-gradient(145deg, #47305d, #9b6e77, #17121f);
+    display: flex;
+    align-items: end;
+    padding: 20px;
+    border-radius: 8px;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.recommendation-info {
+    padding: 15px 0;
+}
+
+.match-badge {
+    background: #2f6148;
+    color: #b5f4ce;
+    padding: 7px 12px;
+    border-radius: 5px;
+    font-size: 11px;
+}
+
+.recommendation-info h2 {
+    margin-top: 22px;
+    font-size: 32px;
+}
+
+.movie-meta {
+    color: #aaa5ba;
+    margin: 12px 0 25px;
+    font-size: 13px;
+}
+
+.why-title {
+    color: #ad91f5;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.why-description {
+    color: #c6c2d2;
+    line-height: 1.8;
+    max-width: 500px;
+    margin-bottom: 20px;
+}
+
+
+/* WATCHLIST */
+
+.empty-message {
+    color: #aaa5ba;
+    background: #1d1a2b;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+#watchlist-items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.watchlist-item {
+    background: #272238;
+    border: 1px solid #51436e;
+    border-radius: 8px;
+    padding: 15px;
+    color: white;
+}
+
+.watchlist-item button {
+    background: none;
+    border: none;
+    color: #c3a7ff;
+    cursor: pointer;
+    margin-left: 12px;
+}
+
+
+/* FOOTER */
+
+footer {
+    border-top: 1px solid #302c40;
+    padding: 35px 8%;
+    text-align: center;
+}
+
+footer p {
+    color: #aaa5ba;
+    margin-top: 12px;
+    font-size: 13px;
+}
+
+.copyright {
+    font-size: 11px;
+}
+
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 17px;
+    }
+
+    .movie-grid,
+    .mood-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero {
+        padding: 75px 7%;
+    }
+}
+
+@media (max-width: 550px) {
+
+    .section {
+        padding: 50px 6%;
+    }
+
+    .movie-grid,
+    .mood-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .poster {
+        height: 210px;
+    }
+
+    .recommendation-card {
+        flex-direction: column;
+    }
+
+    .recommendation-poster {
+        width: 100%;
+    }
+
+    .section-heading h2 {
+        font-size: 23px;
+    }
+
+    .hero-note {
+        display: none;
+    }
+}
+
+
+
+/* Dynamic Movie Cards */
+
+.movie-card {
+  background: #1b1b29;
+  border-radius: 14px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.movie-card:hover {
+  transform: translateY(-7px);
+}
+
+.movie-poster {
+  height: 220px;
+  background: linear-gradient(135deg, #30204f, #7546a5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+  padding: 15px;
+  text-align: center;
+}
+
+.movie-info {
+  padding: 18px;
+}
+
+.movie-info h3 {
+  margin-bottom: 10px;
+}
+
+.movie-info p {
+  margin-bottom: 10px;
+  color: #c5c5d3;
+  font-size: 14px;
+}
+
+.movie-info button {
+  margin-top: 8px;
+}
+
+/* Improved Watchlist Button */
+
+.save-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 100%;
+  padding: 13px 16px;
+  margin-top: 12px;
+  border: 1px solid #8055b5;
+  border-radius: 9px;
+  background: #302044;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.save-btn:hover {
+  background: #56347d;
+  transform: translateY(-2px);
+}
+
+.save-btn .btn-icon {
+  font-size: 21px;
+  font-weight: bold;
+}
+
+/* Green button after adding */
+
+.save-btn.added {
+  background: #174d35;
+  border-color: #28a86b;
+  color: #65e6a3;
+  cursor: default;
+}
+
+.save-btn.added:hover {
+  background: #174d35;
+  transform: none;
+}
+
+/* Movie Search Section */
+
+.search-section {
+  padding: 30px 8%;
+}
+
+.search-section h2 {
+  margin-bottom: 18px;
+}
+
+#movie-search {
+  width: 100%;
+  max-width: 550px;
+  padding: 15px 18px;
+  background: #1b1b29;
+  color: white;
+  border: 1px solid #67458e;
+  border-radius: 10px;
+  outline: none;
+  font-size: 16px;
+}
+
+#movie-search:focus {
+  border-color: #a78bfa;
+}
+
+#search-message {
+  color: #b9b4c9;
+  margin-top: 12px;
+}
+
+/* TMDB Movie Posters */
+
+.movie-poster {
+    width: 100%;
+    height: 280px;
+    overflow: hidden;
+    border-radius: 10px;
+    background: #1c1c25;
+}
+
+.movie-poster img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
